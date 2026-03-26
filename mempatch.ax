@@ -1,0 +1,4 @@
+::astris::console::native::mem -8 0x1fc0977c4 0x0
+::astris::console::native::mem -8 0x1fc0977c5 0x0
+::astris::console::native::mem -8 0x1fc0977c6 0x80
+::astris::console::native::mem -8 0x1fc0977c7 0xd2

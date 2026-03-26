@@ -1,0 +1,7 @@
+::astris::console::native::cpu pcore0
+::astris::soc::fromreset
+::astris::console::native::tbm iboot
+::astris::console::native::go
+sleep 1
+::astris::console::script /Users/daniel/Desktop/15Plus/mempatch.ax
+::astris::console::native::go
